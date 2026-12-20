@@ -8,6 +8,23 @@ p{line-height:1.8;color:#f3dce8}.visual{width:min(100%,350px);margin:20px auto;b
 button{border:1px solid #ffc0da;background:linear-gradient(135deg,#f18ab6,#bd5b93);color:#2a1020;border-radius:999px;padding:14px 24px;font-weight:bold;cursor:pointer}
 .message{margin:22px auto 0;padding:18px;border-radius:18px;background:#ffffff0c;border:1px solid #ffffff1b;line-height:1.8;color:#ffeaf3;animation:fade .6s ease}.hidden{display:none}.signature{color:#f4a9cb;font-style:italic;margin-top:12px}.footer{font:11px Arial;color:#bca6b6;margin-top:22px;letter-spacing:.08em}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media(max-width:420px){.card{padding:26px 16px}.visual{width:min(100%,310px)}}
+  .our-photo {
+  width: 85%;
+  max-width: 280px;
+  margin-top: 20px;
+  border-radius: 22px;
+  border: 3px solid #f4a9cb;
+  box-shadow: 0 0 25px #ff6da966;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.photo-caption {
+  color: #f4a9cb;
+  font-style: italic;
+  margin-top: 12px;
+}
 </style></head><body><main class="card">
 <div class="eyebrow"></div><h1>Günaydın<br>askimmm ☀️❤️</h1>
 <p>Benim biricik sevgilim uyanmisss.</p>
@@ -15,5 +32,10 @@ button{border:1px solid #ffc0da;background:linear-gradient(135deg,#f18ab6,#bd5b9
 <p></p>
 <button id="open">SANA BİR NOTUM VAR 💌</button>
 <div class="message hidden" id="message">Gunaydin bitanemmm, gunun senin kadar guzel olsunnn,seni coooccoock seviyorum.❤️❤️❤️<div class="signature"></div>
+  <img src="foto.jpg.jpeg" class="our-photo" alt="Bizim fotoğrafımız">
+
+<p class="photo-caption">
+  En sevdiğim anılarımın hepsi seninle güzel. ❤️
+</p>
 <div class="footer">kereminden sana..</div></main>
 <script>document.getElementById('open').addEventListener('click',()=>{let m=document.getElementById('message');m.classList.toggle('hidden');document.getElementById('open').textContent=m.classList.contains('hidden')?'SANA BİR NOTUM VAR 💌':'NOTUMU KAPAT ❤️'});</script></body></html>
